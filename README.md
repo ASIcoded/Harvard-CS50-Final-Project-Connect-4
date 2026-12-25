@@ -197,6 +197,4 @@ https://www.w3schools.com/python/python_variables_global.asp
 Changing the value of a global variable in a function - used for the game settings easy mode and two player mode
 
 https://www.geeksforgeeks.org/python/different-ways-to-clear-a-list-in-python/
-How to clear a list in python - used to clear the discs and players lists at the start of each game
-#   C o n n e c t - 4  
- 
+How to clear a list in python - used to clear the discs and players lists at the start of each game 
